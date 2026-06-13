@@ -1,0 +1,13 @@
+# Ignore data and log files
+*.csv
+*.log
+*.json
+
+# Ignore Python environment and cache
+__pycache__/
+*.pyc
+cowrie-env/
+.env
+
+# Splunk local configs that shouldn't be shared
+*.conf.local
